@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025 Summer Tech Bootcamp</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6, #ec4899);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: gradient 3s ease infinite;
+            background-size: 200% 200%;
+        }
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .hero-bg {
+            background: radial-gradient(circle at 70% 30%, rgba(59, 130, 246, 0.2) 0%, rgba(17, 24, 39, 1) 70%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.3);
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-gray-900/90 backdrop-blur-sm z-50 border-b border-gray-800">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center mr-3">
+                    <i class="fas fa-laptop-code text-white text-xl"></i>
+                </div>
+                <span class="text-xl font-bold text-blue-400">Tech<span class="text-purple-400">Bootcamp</span></span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="hover:text-blue-400 transition">Home</a>
+                <a href="#learn" class="hover:text-blue-400 transition">What You'll Learn</a>
+                <a href="#features" class="hover:text-blue-400 transition">Features</a>
+                <a href="#schedule" class="hover:text-blue-400 transition">Schedule</a>
+                <a href="#register" class="hover:text-blue-400 transition">Register</a>
+            </div>
+            <a href="#register" class="bg-gradient-to-r from-blue-600 to-purple-600 px-6 py-2 rounded-full font-medium hover:from-blue-500 hover:to-purple-500 transition md:hidden">
+                Register Now
+            </a>
+            <button class="md:hidden focus:outline-none" id="menuBtn">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+        <!-- Mobile menu -->
+        <div class="md:hidden hidden bg-gray-800 py-3 px-4" id="mobileMenu">
+            <div class="flex flex-col space-y-3">
+                <a href="#home" class="hover:text-blue-400 transition">Home</a>
+                <a href="#learn" class="hover:text-blue-400 transition">What You'll Learn</a>
+                <a href="#features" class="hover:text-blue-400 transition">Features</a>
+                <a href="#schedule" class="hover:text-blue-400 transition">Schedule</a>
+                <a href="#register" class="hover:text-blue-400 transition">Register</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg pt-24 pb-16 md:pt-32 md:pb-24 px-4">
+        <div class="container mx-auto flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">
+                    <span class="gradient-text">2025 Summer Tech Bootcamp</span>
+                </h1>
+                <p class="text-xl text-gray-300 mb-8">
+                    Empowering young minds with cutting-edge technology skills for the digital future.
+                </p>
+                <div class="flex flex-wrap gap-4 mb-8">
+                    <div class="flex items-center bg-gray-800/50 px-4 py-2 rounded-full">
+                        <i class="fas fa-calendar-alt text-blue-400 mr-2"></i>
+                        <span>August  4 - september 5 2025</span>
+                    </div>
+                    <div class="flex items-center bg-gray-800/50 px-4 py-2 rounded-full">
+                        <i class="fas fa-clock text-purple-400 mr-2"></i>
+                        <span>10AM - 2PM (Mon-Thurs)</span>
+                    </div>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#register" class="bg-gradient-to-r from-blue-600 to-purple-600 px-8 py-4 rounded-full font-bold text-lg hover:from-blue-500 hover:to-purple-500 transition text-center">
+                        Register Now <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                    <a href="#learn" class="border border-blue-400 text-blue-400 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-400/10 transition text-center">
+                        Learn More
+                    </a>
+             
+                  
+                  
+        </div>
+    </section>
+
+    <!-- What You'll Learn -->
+    <section id="learn" class="py-16 px-4 bg-gray-800">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 gradient-text">What Your Child Will Learn</h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Our comprehensive curriculum is designed to make learning fun while building essential tech skills.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-700/50 rounded-xl p-6 card-hover border border-gray-600">
+                    <div class="w-14 h-14 rounded-full bg-blue-600/20 flex items-center justify-center mb-4">
+                        <i class="fas fa-gamepad text-blue-400 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Game Development</h3>
+                    <p class="text-gray-300">
+                        Build exciting games using beginner-friendly platforms while learning programming fundamentals.
+                    </p>
+                </div>
+                <div class="bg-gray-700/50 rounded-xl p-6 card-hover border border-gray-600">
+                    <div class="w-14 h-14 rounded-full bg-purple-600/20 flex items-center justify-center mb-4">
+                        <i class="fab fa-html5 text-purple-400 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">HTML/CSS</h3>
+                    <p class="text-gray-300">
+                        Create beautiful websites from scratch with the building blocks of the web.
+                    </p>
+                </div>
+                <div class="bg-gray-700/50 rounded-xl p-6 card-hover border border-gray-600">
+                    <div class="w-14 h-14 rounded-full bg-green-600/20 flex items-center justify-center mb-4">
+                        <i class="fab fa-python text-green-400 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Python Programming</h3>
+                    <p class="text-gray-300">
+                        Learn one of the most popular programming languages used in AI, robotics, and data science.
+                    </p>
+                </div>
+                <div class="bg-gray-700/50 rounded-xl p-6 card-hover border border-gray-600">
+                    <div class="w-14 h-14 rounded-full bg-yellow-600/20 flex items-center justify-center mb-4">
+                        <i class="fab fa-js text-yellow-400 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">JavaScript</h3>
+                    <p class="text-gray-300">
+                        Add interactivity to web pages and create dynamic projects with this powerful language.
+                    </p>
+                </div>
+                <div class="bg-gray-700/50 rounded-xl p-6 card-hover border border-gray-600">
+                    <div class="w-14 h-14 rounded-full bg-pink-600/20 flex items-center justify-center mb-4">
+                        <i class="fas fa-robot text-pink-400 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">AI & Robotics</h3>
+                    <p class="text-gray-300">
+                        Introduction to artificial intelligence concepts and hands-on robotics projects.
+                    </p>
+                </div>
+                <div class="bg-gray-700/50 rounded-xl p-6 card-hover border border-gray-600">
+                    <div class="w-14 h-14 rounded-full bg-indigo-600/20 flex items-center justify-center mb-4">
+                        <i class="fas fa-mobile-alt text-indigo-400 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">App Development</h3>
+                    <p class="text-gray-300">
+                        Create your own mobile apps using intuitive drag-and-drop tools.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bonus Features -->
+    <section id="features" class="py-16 px-4">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 gradient-text">Bonus Features</h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    We go beyond teaching with these value-added benefits for our students.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                <div class="bg-gradient-to-br from-gray-800 to-gray-900 rounded-xl p-6 card-hover border border-gray-700">
+                    <div class="w-16 h-16 rounded-full bg-blue-600/30 flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-wifi text-blue-400 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-3">Free Internet Access</h3>
+                    <p class="text-gray-300 text-center">
+                        Enjoy uninterrupted high-speed internet throughout the duration of the bootcamp.
+                    </p>
+                </div>
+                <div class="bg-gradient-to-br from-gray-800 to-gray-900 rounded-xl p-6 card-hover border border-gray-700">
+                    <div class="w-16 h-16 rounded-full bg-purple-600/30 flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-user-graduate text-purple-400 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-3">Mentorship</h3>
+                    <p class="text-gray-300 text-center">
+                        One-on-one guidance from experienced tech professionals in our community.
+                    </p>
+                </div>
+                <div class="bg-gradient-to-br from-gray-800 to-gray-900 rounded-xl p-6 card-hover border border-gray-700">
+                    <div class="w-16 h-16 rounded-full bg-green-600/30 flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-award text-green-400 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-3">Certificate</h3>
+                    <p class="text-gray-300 text-center">
+                        Official certificate of completion to recognize your child's achievement.
+                    </p>
+                </div>
+                <div class="bg-gradient-to-br from-gray-800 to-gray-900 rounded-xl p-6 card-hover border border-gray-700">
+                    <div class="w-16 h-16 rounded-full bg-yellow-600/30 flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-laptop-code text-yellow-400 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-3">Practical Projects</h3>
+                    <p class="text-gray-300 text-center">
+                        Hands-on projects to reinforce learning and build a portfolio of work.
+                    </p>
+                </div>
+                <div class="bg-gradient-to-br from-gray-800 to-gray-900 rounded-xl p-6 card-hover border border-gray-700">
+                    <div class="w-16 h-16 rounded-full bg-pink-600/30 flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-users text-pink-400 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-3">Small Class Size</h3>
+                    <p class="text-gray-300 text-center">
+                        Limited to 10 students per instructor for personalized attention.
+                    </p>
+                </div>
+                <div class="bg-gradient-to-br from-gray-800 to-gray-900 rounded-xl p-6 card-hover border border-gray-700">
+                    <div class="w-16 h-16 rounded-full bg-indigo-600/30 flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-smile-beam text-indigo-400 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-3">Fun Activities</h3>
+                    <p class="text-gray-300 text-center">
+                        Energizers, tech quizzes, and mini competitions to make learning enjoyable.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule -->
+    <section id="schedule" class="py-16 px-4 bg-gray-800">
+        <div class="container mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 gradient-text">Schedule & Time</h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Our program is designed to fit conveniently into your child's summer break.
+                </p>
+            </div>
+            <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-gray-700/50 rounded-xl p-6 border border-gray-600">
+                    <h3 class="text-2xl font-bold mb-6 text-center gradient-text">Program Duration</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 rounded-full bg-blue-600/20 flex items-center justify-center mr-4">
+                                <i class="fas fa-calendar-check text-blue-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Start Date</h4>
+                                <p class="text-gray-300">August 5, 2025</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 rounded-full bg-blue-600/20 flex items-center justify-center mr-4">
+                                <i class="fas fa-calendar-check text-blue-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">End Date</h4>
+                                <p class="text-gray-300">sepetember 5, 2025</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 rounded-full bg-blue-600/20 flex items-center justify-center mr-4">
+                                <i class="fas fa-clock text-blue-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Daily Schedule</h4>
+                                <p class="text-gray-300">10:00 AM - 2:00 PM (Monday - Thursday)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-700/50 rounded-xl p-6 border border-gray-600">
+                    <h3 class="text-2xl font-bold mb-6 text-center gradient-text">Typical Day</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 rounded-full bg-purple-600/20 flex items-center justify-center mr-4">
+                                <span class="text-purple-400">10:00</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Morning Session</h4>
+                                <p class="text-gray-300">Interactive learning and demonstrations</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 rounded-full bg-purple-600/20 flex items-center justify-center mr-4">
+                                <span class="text-purple-400">12:00</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Lunch Break</h4>
+                                <p class="text-gray-300">45-minute break (bring your own lunch)</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 rounded-full bg-purple-600/20 flex items-center justify-center mr-4">
+                                <span class="text-purple-400">12:45</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Afternoon Session</h4>
+                                <p class="text-gray-300">Hands-on projects and activities</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 rounded-full bg-purple-600/20 flex items-center justify-center mr-4">
+                                <span class="text-purple-400">2:00</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Program Ends</h4>
+                                <p class="text-gray-300">Wrap-up and Q&A</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Register -->
+    <section id="register" class="py-16 px-4">
+        <div class="container mx-auto max-w-4xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 gradient-text">Register Now</h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Secure your child's spot in this transformative tech experience.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-gradient-to-br from-gray-800 to-gray-900 rounded-xl p-8 border border-gray-700">
+                    <h3 class="text-2xl font-bold mb-4">Bootcamp Fee</h3>
+                    <div class="bg-gray-700/50 rounded-lg p-6 mb-6">
+                        <div class="text-4xl font-bold mb-2 gradient-text">₦30,000</div>
+                        <p class="text-gray-300">Per student for the full 5-week program</p>
+                    </div>
+                    <div class="mb-6">
+                        <h4 class="font-bold text-lg mb-3">What's included:</h4>
+                        <ul class="space-y-2 text-gray-300">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-400 mr-2 mt-1"></i>
+                                <span>4 weeks of intensive training</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-400 mr-2 mt-1"></i>
+                                <span>All learning materials</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-400 mr-2 mt-1"></i>
+                                <span>Certificate of completion</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-400 mr-2 mt-1"></i>
+                                <span>Free internet access</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-400 mr-2 mt-1"></i>
+                                <span>Small class size (max 10 students)</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="pt-4 border-t border-gray-700">
+                        <p class="text-gray-400">Need payment plan options? <a href="#contact" class="text-blue-400 hover:underline">Contact us</a></p>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-br from-gray-800 to-gray-900 rounded-xl p-8 border border-gray-700">
+                    <h3 class="text-2xl font-bold mb-6">Registration Form</h3>
+                    <form id="registerForm" class="space-y-4">
+                        <div>
+                            <label for="parentName" class="block text-gray-300 mb-2">Parent/Guardian Name</label>
+                            <input type="text" id="parentName" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-gray-300 mb-2">Email Address</label>
+                            <input type="email" id="email" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-gray-300 mb-2">Phone Number</label>
+                            <input type="tel" id="phone" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label for="childName" class="block text-gray-300 mb-2">Child's Name</label>
+                                <input type="text" id="childName" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                            </div>
+                            <div>
+                                <label for="age" class="block text-gray-300 mb-2">Child's Age</label>
+                                <input type="number" id="age" min="8" max="18" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="interest" class="block text-gray-300 mb-2">Child's Primary Interest</label>
+                            <select id="interest" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="">Select an option</option>
+                                <option value="game">Game Development</option>
+                                <option value="web">Web Development</option>
+                                <option value="python">Python Programming</option>
+                                <option value="ai">AI & Robotics</option>
+                                <option value="mobile">Mobile Apps</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full bg-gradient-to-r from-blue-600 to-purple-600 px-6 py-4 rounded-lg font-bold text-lg hover:from-blue-500 hover:to-purple-500 transition">
+                            Complete Registration <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-16 px-4 bg-gray-800">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 gradient-text">Contact Us</h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Have questions? We'd love to hear from you!
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-700/50 rounded-xl p-6 border border-gray-600 text-center">
+                    <div class="w-16 h-16 rounded-full bg-blue-600/20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-map-marker-alt text-blue-400 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Location</h3>
+                    <p class="text-gray-300">
+                        No 11, Akinabi Akinpelu Street<br>
+                        Bashorun, Ibadan
+                    </p>
+                </div>
+                <div class="bg-gray-700/50 rounded-xl p-6 border border-gray-600 text-center">
+                    <div class="w-16 h-16 rounded-full bg-purple-600/20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-phone-alt text-purple-400 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Call Us</h3>
+                    <p class="text-gray-300">
+                        +234 812 345 6789<br>
+                        Monday - Friday, 9AM - 5PM
+                    </p>
+                </div>
+                <div class="bg-gray-700/50 rounded-xl p-6 border border-gray-600 text-center">
+                    <div class="w-16 h-16 rounded-full bg-green-600/20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fab fa-whatsapp text-green-400 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">WhatsApp</h3>
+                    <p class="text-gray-300 mb-4">
+                        Chat with us instantly for quick questions
+                    </p>
+                    <a href="https://wa.me/2348123456789" class="inline-block bg-green-600 hover:bg-green-500 text-white px-6 py-2 rounded-full transition">
+                        <i class="fab fa-whatsapp mr-2"></i> Message Us
+                    </a>
+                </div>
+            </div>
+            <div class="mt-12 bg-gray-700/50 rounded-xl p-6 border border-gray-600">
+                <h3 class="text-2xl font-bold mb-6 text-center gradient-text">Find Us on the Map</h3>
+                <div class="aspect-w-16 aspect-h-9 bg-gray-900 rounded-lg overflow-hidden">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.551086496481!2d3.877789315102479!3d7.492530294581924!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1039edcf8d9a8a3f%3A0x8f4a2b46938e3e5!2s11%20Akinabi%20Akinpelu%20St%2C%20Bashorun%2C%20Ibadan%2C%20Oyo!5e0!3m2!1sen!2sng!4v1629980386379!5m2!1sen!2sng" 
+                            width="100%" 
+                            height="400" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy"
+                            class="rounded-lg"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-12 px-4 border-t border-gray-800">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center mr-3">
+                            <i class="fas fa-laptop-code text-white text-xl"></i>
+                        </div>
+                        <span class="text-xl font-bold text-blue-400">Tech<span class="text-purple-400">Bootcamp</span></span>
+                    </div>
+                    <p class="text-gray-400 mt-2 max-w-md">
+                        Empowering the next generation of tech innovators through hands-on, project-based learning.
+                    </p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-blue-400 transition">
+                        <i class="fab fa-facebook-f text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-blue-400 transition">
+                        <i class="fab fa-twitter text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-blue-400 transition">
+                        <i class="fab fa-instagram text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-blue-400 transition">
+                        <i class="fab fa-linkedin-in text-2xl"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>edit and designed by jat maomo tech&copy; 2025 Tech Bootcamp. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp float button -->
+    <a href="https://wa.me/2348123456789" class="fixed bottom-6 right-6 bg-green-600 w-14 h-14 rounded-full flex items-center justify-center text-white text-2xl shadow-lg hover:bg-green-500 transition">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to top button -->
+    <button id="backToTop" class="fixed bottom-20 right-6 bg-blue-600 w-12 h-12 rounded-full flex items-center justify-center text-white text-xl shadow-lg hover:bg-blue-500 transition hidden">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Back to top button
+        const backToTopBtn = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopBtn.classList.remove('hidden');
+            } else {
+                backToTopBtn.classList.add('hidden');
+            }
+        });
+        
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Form submission
+        const form = document.getElementById('registerForm');
+        
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you for registering! We will contact you shortly with payment details.');
+            form.reset();
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                
+                // Close mobile menu if open
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>k
